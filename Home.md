@@ -4,7 +4,7 @@ All projects require tools including those of a digital nature.  This will be ou
 
 ##Current Known Tooling
 1. Three.js
-2. https://github.com/borismus/webvr-boilerplate (framework independant)
+2. [Boiler Plate Repo](https://github.com/borismus/webvr-boilerplate) || [Our wiki tutorial](https://github.com/poetic/VR-Docs/wiki/Web-VR-Boiler-Plate) (framework independant)
 3. https://github.com/poetic/poetic-vr-boilerplate/ (meteor smart package)
 4. Google Cardboard of some kind: https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=google+cardboard&tbm=shop
 5. Occulus Rift: https://www.oculus.com/en-us/
